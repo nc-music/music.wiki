@@ -1,1 +1,1 @@
-Welcome to the media wiki!
+[Debugging and resetting the database](https://github.com/owncloud/music/wiki/Debugging-and-resetting-the-database)
