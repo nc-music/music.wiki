@@ -17,7 +17,7 @@ DELETE FROM *PREFIX*music_scanned_users;
 ```
 **Note:** Replace `*PREFIX*` with your prefix - usually `oc_`.
 
-On Previous version of the music app (minimum until 5.0.12), the following statements work:
+On previous version of the music app (minimum until 5.0.12), the following statements work:
 
 ```
 DELETE FROM oc_media_artists;
