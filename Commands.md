@@ -1,3 +1,5 @@
+== Trigger rescan ==
+
 Use the `music:scan` command to rescan the music metadata for a specific user or all.
 
 ```
