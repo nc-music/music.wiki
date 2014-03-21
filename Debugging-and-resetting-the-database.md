@@ -13,14 +13,5 @@ DELETE FROM *PREFIX*music_artists;
 DELETE FROM *PREFIX*music_albums;
 DELETE FROM *PREFIX*music_album_artists;
 DELETE FROM *PREFIX*music_tracks;
-DELETE FROM *PREFIX*music_scanned_users;
 ```
 **Note:** Replace `*PREFIX*` with your prefix - usually `oc_`.
-
-On previous version of the music app (minimum until 5.0.12), the following statements work:
-
-```
-DELETE FROM oc_media_artists;
-DELETE FROM oc_media_albums;
-DELETE FROM oc_media_songs;
-```
