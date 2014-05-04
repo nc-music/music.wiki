@@ -1,3 +1,0 @@
-### Why can Chrome/Chromium just play MP3 files?
-
-The HTML5 Audio implementation has an [issue](https://code.google.com/p/chromium/issues/detail?id=111281) which causes random stalling of playback. Therefore I decide to switch to the Flash fallback which just support MP3 as audio file format (see [SoundManager 2](http://www.schillmania.com/projects/soundmanager2/doc/#soundmanager-usehtml5audio) chapter "Additional HTML5 formats: OGG, WAV").
