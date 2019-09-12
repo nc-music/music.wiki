@@ -1,3 +1,5 @@
+[Ampache](https://github.com/owncloud/music/wiki/Ampache)
+
 [Debugging and resetting the database](https://github.com/owncloud/music/wiki/Debugging-and-resetting-the-database)
 
 [Commands](https://github.com/owncloud/music/wiki/Commands)
