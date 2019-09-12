@@ -4,3 +4,8 @@ The following Ampache client applications have been tested to be compatible with
 
 - [Power Ampache](https://f-droid.org/en/packages/com.antoniotari.reactiveampacheapp/) (Android)
 - [Tomahawk](https://www.tomahawk-player.org/#) with Ampache plugin (available for many platforms, tested on Windows 10)
+
+
+### Setting up
+
+[Here](https://ownyourbits.com/2018/08/28/stream-you-music-with-nextcloud-music-and-power-ampache/) you can find a step-by-step guide for setting up the connection between the Music app and Power Ampache by @nachoparker.
