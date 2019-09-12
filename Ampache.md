@@ -1,0 +1,6 @@
+The Music app contains an Ampache compatible server. However, it does not function with all the client applications which are advertised to be compatible with Ampache. This may be because of errors in the clients or because the Music app may implement different version of the Ampache interface than what is expected by a specific client. Furthermore, the Music app does not implement the whole Ampache interface but only a large subset of it.
+
+The following Ampache client applications have been tested to be compatible with the Music app:
+
+- [Power Ampahce](https://f-droid.org/en/packages/com.antoniotari.reactiveampacheapp/) (Android)
+- [Tomahawk](https://www.tomahawk-player.org/#) with Ampache plugin (available for many platforms, tested on Windows 10)
