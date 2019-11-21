@@ -5,4 +5,4 @@ The Music app has supported also the Subsonic interface starting from version 0.
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
 - [Clementine](https://www.clementine-player.org/) (Multi-platform, tested on Windows)
 
-(*) The version 5.4.4 sold on Play Store does not work properly with the Music app. The version 5.0.3 is available on F-Droid for free, and it works fine.
+(*) The version 5.4.4 sold on Play Store does not work properly with the Music app. The version 5.0.3 is available on F-Droid for free, and it works fine. However, there is a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic_DSub_workaround) if you really want to use DSub 5.4.4.
