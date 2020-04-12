@@ -4,7 +4,7 @@ The following Ampache client applications have been tested to be compatible with
 
 - [Power Ampache](https://f-droid.org/en/packages/com.antoniotari.reactiveampacheapp/) (Android)
 - [Just Player](https://apkpure.com/just-player/jp.co.kayo.android.localplayer) (Android)
-- [Tomahawk](https://www.tomahawk-player.org/#) with Ampache plugin (multi-platform, tested on Windows 10)
+- [Tomahawk](https://www.tomahawk-player.org/#) with the Ampache plugin (multi-platform, tested on Windows 10)
 - [Kodi](https://kodi.tv/) with the [Ampache plugin](https://github.com/ampache/ampache-xbmc-plugin) (multi-platform, tested on Windows 10)
 
 
