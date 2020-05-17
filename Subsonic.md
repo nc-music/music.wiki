@@ -2,17 +2,20 @@ The Music app has supported also the Subsonic interface starting from version 0.
 
 If the client app offers an option to use token/salt authentication, it should be disabled. The option may also be called something like "LDAP support" in which case it should be enabled (ownCloud Music does not support token/salt authentication and neither does the real Subsonic server in case LDAP is being used).
 
-This is a list of Subsonic clients which have been tested to be compatible with the Music app v0.12.1:
+This is a list of Subsonic clients which have been tested to be compatible with the Music app v0.14.1:
 - [Subsonic Music Streamer](https://play.google.com/store/apps/details?id=net.sourceforge.subsonic.androidapp&hl=en) (Android)
 - [DSub](https://f-droid.org/packages/github.daneren2005.dsub/) (Android) (*)
 - [Audinaut](https://github.com/nvllsvm/Audinaut/releases) (Android) (**)
+- [UltraSonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (***)
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
 - [Clementine](https://www.clementine-player.org/) (Multi-platform, tested on Windows)
-- [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS) (***)
+- [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS) (****)
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS)
 
 (*) The version 5.4.4 sold on Play Store does not work properly with the Music app. The version 5.0.3 is available on F-Droid for free, and it works fine. However, there is a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic:-Workaround-for-using-DSub-5.4.4) if you really want to use DSub 5.4.4.
 
 (**) Works starting from the version 0.5.0. The token/salt authentication should be disabled from the server settings of Audinaut.
 
-(***) The app has problems playing tracks in FLAC format.
+(***) Not compatible with Music app versions lower than 0.14.1. The option "Enable support for LDAP users" must be ticked in the server settings.
+
+(****) The app has problems playing tracks in FLAC format.
