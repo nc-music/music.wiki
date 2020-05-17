@@ -1,4 +1,4 @@
-The Music app has supported also the Subsonic interface starting from version 0.11.0. The version 0.11.1 further improved this support. There are many Subsonic compatible client applications but not all of them work with the Music app or at all. 
+The Music app has supported also the Subsonic interface starting from version 0.11.0, and the support has gradually improved in the next versions. There are many Subsonic compatible client applications but not all of them work with the Music app or at all. 
 
 If the client app offers an option to use token/salt authentication, it should be disabled. The option may also be called something like "LDAP support" in which case it should be enabled (ownCloud Music does not support token/salt authentication and neither does the real Subsonic server in case LDAP is being used).
 
