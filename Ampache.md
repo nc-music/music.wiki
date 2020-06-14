@@ -6,6 +6,7 @@ The following Ampache client applications have been tested to be compatible with
 - [Just Player](https://apkpure.com/just-player/jp.co.kayo.android.localplayer) (Android)
 - [Tomahawk](https://www.tomahawk-player.org/#) with the Ampache plugin (multi-platform, tested on Windows 10)
 - [Kodi](https://kodi.tv/) with the [Ampache plugin](https://github.com/ampache/ampache-xbmc-plugin) (multi-platform, tested on Windows 10)
+- [AMPlayer](https://chrome.google.com/webstore/detail/amplayer/fgmlgjpjedpnhbbpahgcknnjkhlbjhgp) (Chrome plugin)
 
 
 ### Setting up
