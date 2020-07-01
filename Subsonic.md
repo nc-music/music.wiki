@@ -12,7 +12,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS) (****)
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS)
 
-(*) The version 5.4.4 sold on Play Store does not work properly with the Music app. The version 5.0.3 is available on F-Droid for free, and it works fine. However, there is a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic-Workaround-for-using-DSub-5.4.4) if you really want to use DSub 5.4.4.
+(*) The version 5.4.4 sold on Play Store does not work properly with the Music app. The version 5.0.3 is available on F-Droid for free, and it works fine. However, there is a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4) if you really want to use DSub 5.4.4.
 
 (**) Works starting from the version 0.5.0. The token/salt authentication should be disabled from the server settings of Audinaut.
 
