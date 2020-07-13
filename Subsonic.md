@@ -11,6 +11,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Clementine](https://www.clementine-player.org/) (Multi-platform, tested on Windows)
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS) (****)
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS)
+- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) (*****)
 
 (*) The version 5.4.4 sold on Play Store does not work properly with the Music app. The version 5.0.3 is available on F-Droid for free, and it works fine. However, there is a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4) if you really want to use DSub 5.4.4.
 
@@ -19,3 +20,5 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 (***) Not compatible with Music app versions older than 0.14.1. The option "Enable support for LDAP users" must be ticked in the server settings.
 
 (****) The app has problems playing tracks in FLAC format.
+
+(*****) The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
