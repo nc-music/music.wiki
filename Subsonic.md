@@ -13,7 +13,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS)
 - [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) (*****)
 
-(*) The version 5.4.4 sold on Play Store does not work properly with the Music app. The version 5.0.3 is available on F-Droid for free, and it works fine. However, there is a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4) if you really want to use DSub 5.4.4. There are also other versions available for download in [github](https://github.com/daneren2005/Subsonic/releases). The latest still compatible with Music app is [5.3.2](https://github.com/daneren2005/Subsonic/releases/tag/5.3.2).
+(*) The version 5.4.4 sold on Play Store does not work properly with the Music app. The version 5.0.3 is available on F-Droid for free, and it works fine. However, there is a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4) if you really want to use DSub 5.4.4. There are also other versions available for download in [github](https://github.com/daneren2005/Subsonic/releases). The latest version still compatible with Music app is [5.3.2](https://github.com/daneren2005/Subsonic/releases/tag/5.3.2).
 
 (**) Works starting from the version 0.5.0. The token/salt authentication should be disabled from the server settings of Audinaut.
 
