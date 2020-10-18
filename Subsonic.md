@@ -4,7 +4,7 @@ If the client app offers an option to use token/salt authentication, it should b
 
 This is a list of Subsonic clients which have been tested to be compatible with the Music app v0.14.1:
 - [Subsonic Music Streamer](https://play.google.com/store/apps/details?id=net.sourceforge.subsonic.androidapp&hl=en) (Android)
-- [DSub](https://f-droid.org/packages/github.daneren2005.dsub/) (Android) (*)
+- [DSub](https://play.google.com/store/apps/details?id=github.daneren2005.dsub&hl=en) (Android) (*)
 - [Audinaut](https://github.com/nvllsvm/Audinaut/releases) (Android) (**)
 - [UltraSonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (Android) (***)
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
@@ -13,7 +13,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS)
 - [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) (*****)
 
-(*) The version 5.4.4 sold on Play Store does not work properly with the Music app. The version 5.0.3 is available on F-Droid for free, and it works fine. However, there is a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4) if you really want to use DSub 5.4.4. There are also other versions available for download in [github](https://github.com/daneren2005/Subsonic/releases). The latest version still compatible with Music app is [5.3.2](https://github.com/daneren2005/Subsonic/releases/tag/5.3.2).
+(*) On the latest DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used but versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4). You can find version 5.0.3 from [F-Droid](https://f-droid.org/en/packages/github.daneren2005.dsub/), and all versions from [github](https://github.com/daneren2005/Subsonic/releases).
 
 (**) Works starting from the version 0.5.0. The token/salt authentication should be disabled from the server settings of Audinaut.
 
