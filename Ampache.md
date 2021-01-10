@@ -1,4 +1,4 @@
-NOTE: Ampache doesn't currently work on Nextcloud 20 because of the issue https://github.com/nextcloud/server/issues/23544. Hence, the following is applicable only on ownCloud and Nextcloud versions < 20.
+NOTE: Ampache doesn't currently work on Nextcloud 20 because of the issue https://github.com/nextcloud/server/issues/23544. The issue has been already fixed in the beta versions of NC21, and the fix should be included also in the version 20.0.5 once it gets released. Hence, the following is applicable only on ownCloud and Nextcloud versions < 20 or >= 20.0.5.
 
 The Music app contains an Ampache compatible server. However, it does not function with all the client applications which are advertised to be compatible with Ampache. This may be because of errors in the clients or because the Music app may implement different version of the Ampache interface than what is expected by a specific client. Furthermore, the Music app does not implement the whole Ampache interface but only a large subset of it.
 
