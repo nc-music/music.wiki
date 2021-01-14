@@ -2,6 +2,7 @@ It is possible to set up the Music app to show details about artists, albums, an
 1. Obtain an API key from Last.fm
 2. Insert that API key to your `config/config.php`
 
+(note: scrobbling to Last.fm is not supported for now)
 
 ## 1. Getting the API key
 To get the API key, first navigate to https://www.last.fm/api/account/create. If you aren't already logged in to Last.fm, you are required to do so, or create a new account if you don't have one already. When you are logged in, the previous link should take yout to a form like this:
