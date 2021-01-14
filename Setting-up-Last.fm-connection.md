@@ -33,4 +33,4 @@ Once you have the file open, you need to add one new key-value pair to the file,
 
 You should now be all set up. You shall find data from Last.fm by clicking the "i" icon after any artist or album name in the Albums view of the Music app. There is information available about almost any artist you can imagine and about a great number of albums, too.
 
-Last.fm data about artists is provided also via the Subsonic API; at least the DSub client application can utilize this data.
+Last.fm data about artists is provided also via the [Subsonic](https://github.com/owncloud/music/wiki/Subsonic) API; at least the DSub client application can utilize this data.
