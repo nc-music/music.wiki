@@ -17,7 +17,7 @@ The following Ampache client applications have been tested to be compatible with
 
 (**) Does not work on Music app versions older than 0.17.0.
 
-(***) The app can uses both Ampache and Subsonic APIs. Ampache is recommended but it doesn't work on Music app versions older than 0.15.1.
+(***) The app can use both Ampache and Subsonic APIs. Ampache is recommended but it doesn't work on Music app versions older than 0.15.1.
 
 ### Setting up
 
