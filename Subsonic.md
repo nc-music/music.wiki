@@ -24,4 +24,4 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 
 [5] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
 
-[6] Currently, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. If you get an infinite redirection problem when trying to use Jamstash directly from https://jamstash.com or by using the Chrome plugin, then it will probably help to install it on the same server with your cloud. Probably this could be solved by tuning the HTTP server settings, too.
+[6] Currently, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. If you experience an infinite redirection problem when trying to use Jamstash directly from https://jamstash.com or by using the Chrome plugin, then it will probably help to install it on the same server with your cloud. Probably this could be solved by tuning the HTTP server settings, too.
