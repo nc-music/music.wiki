@@ -2,12 +2,13 @@ The Music app contains an Ampache compatible server. However, it does not functi
 
 NOTE: Ampache doesn't work on Nextcloud versions 20.0.0 - 20.0.4 because of the issue https://github.com/nextcloud/server/issues/23544. If you are using NC 20, be sure to update to 20.0.5 or newer before setting up the Ampache connection.
 
-The following Ampache client applications have been tested to be compatible with the Music app v0.17.0:
+The following Ampache client applications have been tested to be compatible with the Music app v1.0.0:
 
 - [Power Ampache](https://f-droid.org/en/packages/com.antoniotari.reactiveampacheapp/) (Android) (*)
 - [Just Player](https://apkpure.com/just-player/jp.co.kayo.android.localplayer) (Android)
 - [Amdroid](https://f-droid.org/en/packages/com.sound.ampache/) (Android) (*)
 - [Amproid](https://play.google.com/store/apps/details?id=com.pppphun.amproid&hl=en_GB) (Android) (**)
+- [PatchyAmp](https://play.google.com/store/apps/details?id=com.antlersoft.patchyamp&hl=en&gl=US) (Android, in early development but works)
 - [Kodi](https://kodi.tv/) with the [Ampache plugin](https://github.com/ampache/ampache-xbmc-plugin) (multi-platform, tested on Windows 10)
 - [Tomahawk](https://github.com/tomahawk-player/tomahawk) with the Ampache plugin (abandoned, multi-platform, tested on Windows 10)
 - [AMPlayer](https://chrome.google.com/webstore/detail/amplayer/fgmlgjpjedpnhbbpahgcknnjkhlbjhgp) (Chrome plugin)
