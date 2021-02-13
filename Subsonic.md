@@ -2,23 +2,26 @@ The Music app has supported also the Subsonic interface starting from version 0.
 
 If the client app offers an option to use token/salt authentication, it should be disabled. The option may also be called something like "LDAP support" in which case it should be enabled (ownCloud Music does not support token/salt authentication and neither does the real Subsonic server in case LDAP is being used).
 
-This is a list of Subsonic clients which have been tested to be compatible with the Music app v0.14.1:
+This is a list of Subsonic clients which have been tested to be compatible with the Music app v1.0.0:
 - [Subsonic Music Streamer](https://play.google.com/store/apps/details?id=net.sourceforge.subsonic.androidapp&hl=en) (Android)
-- [DSub](https://play.google.com/store/apps/details?id=github.daneren2005.dsub&hl=en) (Android) (*)
-- [Audinaut](https://github.com/nvllsvm/Audinaut/releases) (Android) (**)
-- [UltraSonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (Android) (***)
+- [DSub](https://play.google.com/store/apps/details?id=github.daneren2005.dsub&hl=en) (Android) [1]
+- [Audinaut](https://github.com/nvllsvm/Audinaut/releases) (Android) [2]
+- [UltraSonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (Android) [3]
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
 - [Clementine](https://www.clementine-player.org/) (Multi-platform, tested on Windows)
-- [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS) (****)
+- [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS) [4]
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS)
-- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) (*****)
+- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [5]
+- [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [6]
 
-(*) Starting from the DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used as they never send those headers. Versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4). You can find version 5.0.3 from [F-Droid](https://f-droid.org/en/packages/github.daneren2005.dsub/), and all versions from [github](https://github.com/daneren2005/Subsonic/releases).
+[1] Starting from the DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used as they never send those headers. Versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4). You can find version 5.0.3 from [F-Droid](https://f-droid.org/en/packages/github.daneren2005.dsub/), and all versions from [github](https://github.com/daneren2005/Subsonic/releases).
 
-(**) Works starting from the version 0.5.0. The token/salt authentication should be disabled from the server settings of Audinaut.
+[2] Works starting from the version 0.5.0. The token/salt authentication should be disabled from the server settings of Audinaut.
 
-(***) Not compatible with Music app versions older than 0.14.1. The option "Enable support for LDAP users" must be ticked in the server settings.
+[3] Not compatible with Music app versions older than 0.14.1. The option "Enable support for LDAP users" must be ticked in the server settings.
 
-(****) The app has problems playing tracks in FLAC format.
+[4] The app has problems playing tracks in FLAC format.
 
-(*****) The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+[5] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+
+[6] Currently, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. If you get an infinite redirection problem when trying to use Jamstash directly from https://jamstash.com or by using the Chrome plugin, then it will probably help to install it on the same server with your cloud. Probably this could be solved by tuning the HTTP server settings, too.
