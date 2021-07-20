@@ -7,12 +7,13 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [DSub](https://play.google.com/store/apps/details?id=github.daneren2005.dsub&hl=en) (Android) [1]
 - [Audinaut](https://github.com/nvllsvm/Audinaut/releases) (Android) [2]
 - [UltraSonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (Android) [3]
+- [Substreamer](https://play.google.com/store/apps/details?id=com.ghenry22.substream2) (Android) [4]
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
 - [Clementine](https://www.clementine-player.org/) (Multi-platform, tested on Windows)
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS)
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS)
-- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [4]
-- [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [5]
+- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [5]
+- [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [6]
 
 [1] Starting from the DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used as they never send those headers. Versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4). You can find version 5.0.3 from [F-Droid](https://f-droid.org/en/packages/github.daneren2005.dsub/), and all versions from [github](https://github.com/daneren2005/Subsonic/releases).
 
@@ -20,6 +21,8 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 
 [3] Not compatible with Music app versions older than 0.14.1. The option "Enable support for LDAP users" must be ticked in the server settings.
 
-[4] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+[4] Substreamer version 5.0.27 has been tested to work while some older versions were not compatible. The option "Use Legacy Authentication" must be enabled when setting up the server connection.
 
-[5] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. If you experience an infinite redirection problem when trying to use Jamstash directly from https://jamstash.com or by using the Chrome plugin, then it will probably help to install it on the same server with your cloud. Probably this could be solved by tuning the HTTP server settings, too.
+[5] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+
+[6] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. If you experience an infinite redirection problem when trying to use Jamstash directly from https://jamstash.com or by using the Chrome plugin, then it will probably help to install it on the same server with your cloud. Probably this could be solved by tuning the HTTP server settings, too.
