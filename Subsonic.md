@@ -9,7 +9,8 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [UltraSonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (Android) [3]
 - [Substreamer](https://play.google.com/store/apps/details?id=com.ghenry22.substream2) (Android) [4]
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
-- [Clementine](https://www.clementine-player.org/) (Multi-platform, tested on Windows)
+- [Clementine](https://www.clementine-player.org/) (Windows/Linux/MaxOS, tested on Windows)
+- [Strawberry Music Player](https://www.strawberrymusicplayer.org/#) (Windows/Linux/MaxOS, tested on Windows)
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS)
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS)
 - [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [5]
