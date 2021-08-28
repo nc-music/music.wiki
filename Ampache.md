@@ -8,7 +8,7 @@ The following Ampache client applications have been tested to be compatible with
 - [Just Player](https://apkpure.com/just-player/jp.co.kayo.android.localplayer) (Android)
 - [Amdroid](https://f-droid.org/en/packages/com.sound.ampache/) (Android) (*)
 - [Amproid](https://play.google.com/store/apps/details?id=com.pppphun.amproid&hl=en_GB) (Android) (**)
-- [Ampache Album Player](https://play.google.com/store/apps/details?id=com.stemaker.ampachealbumplayer) (***)
+- [Ampache Album Player](https://play.google.com/store/apps/details?id=com.stemaker.ampachealbumplayer) (Android) (***)
 - [PatchyAmp](https://play.google.com/store/apps/details?id=com.antlersoft.patchyamp&hl=en&gl=US) (Android)
 - [Kodi](https://kodi.tv/) with the [Ampache plugin](https://github.com/ampache/ampache-xbmc-plugin) (multi-platform, tested on Windows 10)
 - [Tomahawk](https://github.com/tomahawk-player/tomahawk) with the Ampache plugin (abandoned, multi-platform, tested on Windows 10)
