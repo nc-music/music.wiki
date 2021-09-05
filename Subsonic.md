@@ -2,7 +2,7 @@ The Music app has supported also the Subsonic interface starting from version 0.
 
 If the client app offers an option to use token/salt authentication, it should be disabled. The option may also be called something like "LDAP support" in which case it should be enabled (ownCloud Music does not support token/salt authentication and neither does the real Subsonic server in case LDAP is being used).
 
-This is a list of Subsonic clients which have been tested to be compatible with the Music app v1.3.1:
+This is a list of Subsonic clients which have been tested to be compatible with the Music app v1.3.2:
 - [Subsonic Music Streamer](https://play.google.com/store/apps/details?id=net.sourceforge.subsonic.androidapp&hl=en) (Android)
 - [DSub](https://play.google.com/store/apps/details?id=github.daneren2005.dsub&hl=en) (Android) [1]
 - [Audinaut](https://github.com/nvllsvm/Audinaut/releases) (Android) [2]
