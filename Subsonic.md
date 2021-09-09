@@ -21,7 +21,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 
 [2] Works starting from the version 0.5.0. The token/salt authentication should be disabled from the server settings of Audinaut.
 
-[3] Not compatible with Music app versions older than 0.14.1. The option "Enable support for LDAP users" must be ticked in the server settings.
+[3] Not compatible with Music app versions older than 0.14.1. The option "Force plain password authentication" must be ticked in the server settings (in older versions, the corresponding setting was called "Enable support for LDAP users").
 
 [4] Substreamer version 5.0.27 has been tested to work while some older versions were not compatible. The option "Use Legacy Authentication" must be enabled when setting up the server connection.
 
