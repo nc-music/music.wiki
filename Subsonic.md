@@ -13,9 +13,9 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Clementine](https://www.clementine-player.org/) (Windows/Linux/MaxOS, tested on Windows)
 - [Strawberry Music Player](https://www.strawberrymusicplayer.org/#) (Windows/Linux/MaxOS, tested on Windows)
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS)
-- [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS)
-- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [6]
-- [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [7]
+- [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [6]
+- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [7]
+- [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [8]
 
 [1] Starting from the DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used as they never send those headers. Versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4). You can find version 5.0.3 from [F-Droid](https://f-droid.org/en/packages/github.daneren2005.dsub/), and all versions from [github](https://github.com/daneren2005/Subsonic/releases).
 
@@ -27,6 +27,8 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 
 [5] Requires Music v1.3.1 or newer
 
-[6] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+[6] The option to disable the token authentication must be selected
 
-[7] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. If you experience an infinite redirection problem when trying to use Jamstash directly from https://jamstash.com or by using the Chrome plugin, then it will probably help to install it on the same server with your cloud. Probably this could be solved by tuning the HTTP server settings, too.
+[7] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+
+[8] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. If you experience an infinite redirection problem when trying to use Jamstash directly from https://jamstash.com or by using the Chrome plugin, then it will probably help to install it on the same server with your cloud. Probably this could be solved by tuning the HTTP server settings, too.
