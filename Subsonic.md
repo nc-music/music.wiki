@@ -6,7 +6,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Subsonic Music Streamer](https://play.google.com/store/apps/details?id=net.sourceforge.subsonic.androidapp&hl=en) (Android)
 - [DSub](https://play.google.com/store/apps/details?id=github.daneren2005.dsub&hl=en) (Android) [1]
 - [Audinaut](https://github.com/nvllsvm/Audinaut/releases) (Android) [2]
-- [UltraSonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (Android) [3]
+- [Ultrasonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (Android) [3]
 - [Substreamer](https://play.google.com/store/apps/details?id=com.ghenry22.substream2) (Android) [4]
 - [Airsonic Player](https://play.google.com/store/apps/details?id=net.volcanomobile.airsonicplayer) (Android) [5]
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
