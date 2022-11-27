@@ -8,10 +8,8 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Audinaut](https://github.com/nvllsvm/Audinaut/releases) (Android) [2]
 - [Ultrasonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (Android) [3]
 - [Substreamer](https://play.google.com/store/apps/details?id=com.ghenry22.substream2) (Android) [4]
-- [Airsonic Player](https://play.google.com/store/apps/details?id=net.volcanomobile.airsonicplayer) (Android) [5]
 - [Subtracks](https://play.google.com/store/apps/details?id=com.subtracks) (Android)
 - [SonicLair](https://play.google.com/store/apps/details?id=tech.logica10.soniclair) (Android)
-- [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
 - [Clementine](https://www.clementine-player.org/) (Windows/Linux/MaxOS, tested on Windows)
 - [sonixd](https://github.com/jeffvli/sonixd/releases) (Windows/Linux/MacOS, tested on Windows)
 - [Strawberry Music Player](https://www.strawberrymusicplayer.org/#) (Windows/Linux/MaxOS, tested on Windows)
@@ -19,6 +17,10 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [6]
 - [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [7]
 - [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [8]
+
+The following apps have been previously compatible but seemed to be not publicly available on 2023-11-27:
+- [Airsonic Player](https://play.google.com/store/apps/details?id=net.volcanomobile.airsonicplayer) (Android) [5]
+- [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
 
 [1] Starting from the DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used as they never send those headers. Versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4). You can find version 5.0.3 from [F-Droid](https://f-droid.org/en/packages/github.daneren2005.dsub/), and all versions from [github](https://github.com/daneren2005/Subsonic/releases).
 
