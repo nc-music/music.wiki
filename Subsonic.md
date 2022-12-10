@@ -4,7 +4,7 @@ If the client app offers an option to use token/salt authentication, it should b
 
 This is a list of Subsonic clients which have been tested to be compatible with the Music app v1.7.0:
 - [Subsonic Music Streamer](https://play.google.com/store/apps/details?id=net.sourceforge.subsonic.androidapp&hl=en) (Android)
-- [DSub](https://play.google.com/store/apps/details?id=github.daneren2005.dsub&hl=en) (Android) [1]
+- [DSub](https://f-droid.org/en/packages/github.daneren2005.dsub/) (Android) [1]
 - [Audinaut](https://f-droid.org/packages/net.nullsum.audinaut/) (Android) [2]
 - [Ultrasonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (Android) [3]
 - [Substreamer](https://play.google.com/store/apps/details?id=com.ghenry22.substream2) (Android) [4]
@@ -22,7 +22,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 The following app has been previously compatible but seemed to be no longer available on 2022-11-27:
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
 
-[1] Starting from the DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used as they never send those headers. Versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4). You can find version 5.0.3 from [F-Droid](https://f-droid.org/en/packages/github.daneren2005.dsub/), and all versions from [github](https://github.com/daneren2005/Subsonic/releases).
+[1] Starting from the DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used as they never send those headers. Versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4).
 
 [2] Works starting from the version 0.5.0. The token/salt authentication should be disabled from the server settings of Audinaut.
 
