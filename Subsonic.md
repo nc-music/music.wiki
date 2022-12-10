@@ -8,18 +8,18 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Audinaut](https://github.com/nvllsvm/Audinaut/releases) (Android) [2]
 - [Ultrasonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (Android) [3]
 - [Substreamer](https://play.google.com/store/apps/details?id=com.ghenry22.substream2) (Android) [4]
-- [Subtracks](https://play.google.com/store/apps/details?id=com.subtracks) (Android)
-- [SonicLair](https://play.google.com/store/apps/details?id=tech.logica10.soniclair) (Android)
+- [Airsonic Player](https://play.google.com/store/apps/details?id=net.volcanomobile.airsonicplayer) (Android) [5]
+- [Subtracks](https://play.google.com/store/apps/details?id=com.subtracks) (Android) [6]
+- [SonicLair](https://play.google.com/store/apps/details?id=tech.logica10.soniclair) (Android) [7]
 - [Clementine](https://www.clementine-player.org/) (Windows/Linux/MaxOS, tested on Windows)
 - [sonixd](https://github.com/jeffvli/sonixd/releases) (Windows/Linux/MacOS, tested on Windows)
 - [Strawberry Music Player](https://www.strawberrymusicplayer.org/#) (Windows/Linux/MaxOS, tested on Windows)
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS)
-- [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [6]
-- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [7]
-- [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [8]
+- [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [8]
+- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [9]
+- [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [10]
 
-The following apps have been previously compatible but seemed to be not publicly available on 2023-11-27:
-- [Airsonic Player](https://play.google.com/store/apps/details?id=net.volcanomobile.airsonicplayer) (Android) [5]
+The following app has been previously compatible but seemed to be no longer available on 2022-11-27:
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
 
 [1] Starting from the DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used as they never send those headers. Versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4). You can find version 5.0.3 from [F-Droid](https://f-droid.org/en/packages/github.daneren2005.dsub/), and all versions from [github](https://github.com/daneren2005/Subsonic/releases).
@@ -32,8 +32,12 @@ The following apps have been previously compatible but seemed to be not publicly
 
 [5] Requires Music v1.3.1 or newer
 
-[6] The option to disable the token authentication must be selected
+[6] Select "Force plaintext password"
 
-[7] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+[7] Select "Use plaintext password"
 
-[8] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. On Music app versions older than 1.7.0 you may experience infinite redirection problem if Jamstash is not served from the same server which is running the ownCloud/Nextcloud instance.
+[8] The option to disable the token authentication must be selected
+
+[9] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+
+[10] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. On Music app versions older than 1.7.0 you may experience infinite redirection problem if Jamstash is not served from the same server which is running the ownCloud/Nextcloud instance.
