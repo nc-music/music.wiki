@@ -19,7 +19,3 @@ The following Ampache client applications have been tested to be compatible with
 (**) Requires Music v0.17.0 or newer.
 
 (***) The app can use both Ampache and Subsonic APIs. Ampache is recommended but it doesn't work on Music app versions older than 0.15.1.
-
-### Setting up
-
-[Here](https://ownyourbits.com/2018/08/28/stream-you-music-with-nextcloud-music-and-power-ampache/) you can find a step-by-step guide for setting up the connection between the Music app and Power Ampache by @nachoparker.
