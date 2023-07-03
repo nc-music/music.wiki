@@ -11,9 +11,10 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Airsonic Player](https://play.google.com/store/apps/details?id=net.volcanomobile.airsonicplayer) (Android) [5]
 - [Subtracks](https://play.google.com/store/apps/details?id=com.subtracks) (Android) [6]
 - [SonicLair](https://play.google.com/store/apps/details?id=tech.logica10.soniclair) (Android) [7]
-- [Clementine](https://www.clementine-player.org/) (Windows/Linux/MaxOS, tested on Windows)
+- [Clementine](https://www.clementine-player.org/) (Windows/Linux/MacOS, tested on Windows)
 - [sonixd](https://github.com/jeffvli/sonixd/releases) (Windows/Linux/MacOS, tested on Windows)
-- [Strawberry Music Player](https://www.strawberrymusicplayer.org/#) (Windows/Linux/MaxOS, tested on Windows)
+- [Strawberry Music Player](https://www.strawberrymusicplayer.org/#) (Windows/Linux/MacOS, tested on Windows)
+- [Tauon Music Box](https://github.com/Taiko2k/TauonMusicBox) (Windows/Linux, tested on Windows)
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS)
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [8]
 - [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [9]
