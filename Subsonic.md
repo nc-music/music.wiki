@@ -2,7 +2,7 @@ The Music app has supported also the Subsonic interface starting from version 0.
 
 If the client app offers an option to use token/salt authentication, it should be disabled. The option may also be called something like "LDAP support" in which case it should be enabled (ownCloud Music does not support token/salt authentication and neither does the real Subsonic server in case LDAP is being used).
 
-This is a list of Subsonic clients which have been tested to be compatible with the Music app v1.7.0:
+This is a list of Subsonic clients which have been tested to be compatible with the Music app v1.9.1:
 - [Subsonic Music Streamer](https://play.google.com/store/apps/details?id=net.sourceforge.subsonic.androidapp&hl=en) (Android)
 - [DSub](https://f-droid.org/en/packages/github.daneren2005.dsub/) (Android) [1]
 - [Audinaut](https://f-droid.org/packages/net.nullsum.audinaut/) (Android) [2]
@@ -14,11 +14,12 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Clementine](https://www.clementine-player.org/) (Windows/Linux/MacOS, tested on Windows)
 - [sonixd](https://github.com/jeffvli/sonixd/releases) (Windows/Linux/MacOS, tested on Windows)
 - [Strawberry Music Player](https://www.strawberrymusicplayer.org/#) (Windows/Linux/MacOS, tested on Windows)
+- [Supersonic](https://github.com/dweymouth/supersonic) (Windows/..., tested on Windows) [8]
 - [Tauon Music Box](https://github.com/Taiko2k/TauonMusicBox) (Windows/Linux, tested on Windows)
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS)
-- [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [8]
-- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [9]
-- [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [10]
+- [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [9]
+- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [10]
+- [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [11]
 
 The following app has been previously compatible but seemed to be no longer available on 2022-11-27:
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
@@ -37,8 +38,10 @@ The following app has been previously compatible but seemed to be no longer avai
 
 [7] Select "Use plaintext password"
 
-[8] The option to disable the token authentication must be selected
+[8] Select "Use legacy authentication"
 
-[9] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+[9] The option to disable the token authentication must be selected
 
-[10] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. On Music app versions older than 1.7.0 you may experience infinite redirection problem if Jamstash is not served from the same server which is running the ownCloud/Nextcloud instance.
+[10] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+
+[11] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. On Music app versions older than 1.7.0 you may experience infinite redirection problem if Jamstash is not served from the same server which is running the ownCloud/Nextcloud instance.
