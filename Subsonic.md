@@ -14,7 +14,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Clementine](https://www.clementine-player.org/) (Windows/Linux/MacOS, tested on Windows)
 - [sonixd](https://github.com/jeffvli/sonixd/releases) (Windows/Linux/MacOS, tested on Windows)
 - [Strawberry Music Player](https://www.strawberrymusicplayer.org/#) (Windows/Linux/MacOS, tested on Windows)
-- [Supersonic](https://github.com/dweymouth/supersonic) (Windows/..., tested on Windows) [8]
+- [Supersonic](https://github.com/dweymouth/supersonic) (Windows/Linux/MacOS, tested on Windows) [8]
 - [Tauon Music Box](https://github.com/Taiko2k/TauonMusicBox) (Windows/Linux, tested on Windows)
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS)
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [9]
@@ -22,7 +22,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [11]
 
 The following app has been previously compatible but seemed to be no longer available on 2022-11-27:
-- [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows)
+- [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows; not to be mistaken with the more recent application with the same name)
 
 [1] Starting from the DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used as they never send those headers. Versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4).
 
