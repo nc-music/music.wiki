@@ -10,7 +10,7 @@ The following Ampache client applications have been tested to be compatible with
 
 (*) Requires Music v1.9.0 or newer
 
-(**) When checked 2023-10-14, the latest Foam release v0.6.2-beta had a bug breaking the compatibility but it was fixed in the main branch
+(**) When checked 2023-10-14, the latest Foam release v0.6.2-beta had a [bug](https://github.com/Andrew-McGee/foam/issues/14) breaking the compatibility but it was fixed in the main branch
 
 (***) Requires Music v0.17.0 or newer.
 
