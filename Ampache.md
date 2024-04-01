@@ -8,7 +8,7 @@ The following Ampache client applications have been tested to be compatible with
 - [Kodi](https://kodi.tv/) with the [Ampache plugin](https://github.com/ampache/ampache-xbmc-plugin) (multi-platform, tested on Windows 10)
 - [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) (****)
 
-(*) Requires Music v1.9.0 or newer. Many features of Ample do not work if SQLite is used as the DB back-end on your cloud.
+(*) Requires Music v1.9.0 or newer. Many features of Ample do not work with SQLite as DB back-end, unless you [install the REGEX support to your DB](https://stackoverflow.com/a/8338515).
 
 (**) Requires Music v1.9.0 or newer. When checked 2023-10-14, the latest Foam release v0.6.2-beta had a [bug](https://github.com/Andrew-McGee/foam/issues/14) breaking the compatibility but it was fixed in the main branch
 
