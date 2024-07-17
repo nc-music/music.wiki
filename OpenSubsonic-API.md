@@ -10,6 +10,8 @@ The original [Subsonic API](https://www.subsonic.org/pages/api.jsp) reached its 
 - Endpoint [`search3`](https://opensubsonic.netlify.app/docs/endpoints/search3/) allows getting the whole library with the empty argument `query=`
 - Endpoint [`getOpenSubsonicExtensions`](https://opensubsonic.netlify.app/docs/endpoints/getopensubsonicextensions/)
 - Endpoint [`getLyricsBySongId`](https://opensubsonic.netlify.app/docs/endpoints/getlyricsbysongid/)
+  * The `lang` field is always returned as "xxx"
+  * The `offset` field is always returned as 0 because the timestamps returned are already adjusted with the offset by the Music app
 - The response type [`Child`](https://opensubsonic.netlify.app/docs/responses/child/) has the added fields `played` and `sortName`
 - The response type [`AlbumID3`](https://opensubsonic.netlify.app/docs/responses/albumid3/) has the added field `sortName`
 - The response type [`AlbumID3WithSongs`](https://opensubsonic.netlify.app/docs/responses/albumid3withsongs/) has the added field `sortName`
