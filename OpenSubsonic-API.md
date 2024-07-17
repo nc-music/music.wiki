@@ -1,0 +1,16 @@
+The original [Subsonic API](https://www.subsonic.org/pages/api.jsp) reached its final version 1.16.1 many years ago and hasn't been maintained since. After that, numerous Subsonic-compatible clients and servers have been created as open source projects, while the original Subsonic server is closed source.
+
+[OpenSubsonic API](https://opensubsonic.netlify.app/docs/) is an open source initiative to create backward-compatible extensions for the original Subsonic API. It's supported by several servers and clients and being actively developed. The Subsonic server back-end in ownCloud Music app supports some of these extensions.
+
+### Extensions supported in Music v2.0.0
+
+- All [subsonic-response](https://opensubsonic.netlify.app/docs/responses/subsonic-response/) objects have the added fields `openSubsonic`, `type`, and `serverVersion`
+  * `type` is either "owncloud music" or "nextcloud music", depending on the host cloud
+- [HTTP POST data](https://opensubsonic.netlify.app/docs/api-reference/#post-support) supported for passing the API method arguments
+- Endpoint [`search3`](https://opensubsonic.netlify.app/docs/endpoints/search3/) allows getting the whole library with the empty argument `query=`
+- Endpoint [`getOpenSubsonicExtensions`](https://opensubsonic.netlify.app/docs/endpoints/getopensubsonicextensions/)
+- Endpoint [`getLyricsBySongId`](https://opensubsonic.netlify.app/docs/endpoints/getlyricsbysongid/)
+- The response type [`Child`](https://opensubsonic.netlify.app/docs/responses/child/) has the added fields `played` and `sortName`
+- The response type [`AlbumID3`](https://opensubsonic.netlify.app/docs/responses/albumid3/) has the added field `sortName`
+- The response type [`AlbumID3WithSongs`](https://opensubsonic.netlify.app/docs/responses/albumid3withsongs/) has the added field `sortName`
+- The response type [`ArtistID3`](https://opensubsonic.netlify.app/docs/responses/artistid3/) has the added field `sortName`
