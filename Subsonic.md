@@ -21,7 +21,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [10]
 - [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [11]
 - [Jamstash](https://github.com/tsquillario/Jamstash) (web browser) [12]
-- [Airsonic (refix)](https://github.com/tamland/airsonic-refix)
+- [Airsonic (refix)](https://github.com/tamland/airsonic-refix) (web browser)
 
 The following app has been previously compatible but seemed to be no longer available on 2022-11-27:
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows; not to be mistaken with the more recent application with the same name)
