@@ -2,7 +2,7 @@ The Music app has supported also the Subsonic interface starting from version 0.
 
 If the client app offers an option to use token/salt authentication, it should be disabled. Or if the option mentions "plain text authentication" or "legacy authentication", then it should be enabled. The option may also be called something like "LDAP support" in which case it should be enabled (ownCloud Music does not support token/salt authentication and neither does the real Subsonic server in case LDAP is being used).
 
-This is a list of Subsonic clients which have been tested to be compatible with the Music app v1.9.1:
+This is a list of Subsonic clients which have been tested to be compatible with the Music app v2.0.1:
 - [Subsonic Music Streamer](https://play.google.com/store/apps/details?id=net.sourceforge.subsonic.androidapp&hl=en) (Android)
 - [DSub](https://f-droid.org/en/packages/github.daneren2005.dsub/) (Android) [1]
 - [Audinaut](https://f-droid.org/packages/net.nullsum.audinaut/) (Android) [2]
@@ -20,7 +20,8 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS)
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [10]
 - [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [11]
-- [Jamstash](https://github.com/tsquillario/Jamstash) (HTML5) [12]
+- [Jamstash](https://github.com/tsquillario/Jamstash) (web browser) [12]
+- [Airsonic (refix)](https://github.com/tamland/airsonic-refix)
 
 The following app has been previously compatible but seemed to be no longer available on 2022-11-27:
 - [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows; not to be mistaken with the more recent application with the same name)
