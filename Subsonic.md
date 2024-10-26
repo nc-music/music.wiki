@@ -13,7 +13,8 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [SonicLair](https://play.google.com/store/apps/details?id=tech.logica10.soniclair) (Android) [7]
 - [Symfonium](https://symfonium.app/) (Android) [8]
 - [Clementine](https://www.clementine-player.org/) (Windows/Linux/MacOS, tested on Windows)
-- [sonixd](https://github.com/jeffvli/sonixd/releases) (Windows/Linux/MacOS, tested on Windows)
+- [Feishin](https://github.com/jeffvli/feishin/releases) (Windows/Linux/MacOS, tested on Windows)
+- [sonixd](https://github.com/jeffvli/sonixd/releases) (Windows/Linux/MacOS, tested on Windows, superseded by Feishin)
 - [Strawberry Music Player](https://www.strawberrymusicplayer.org/#) (Windows/Linux/MacOS, tested on Windows)
 - [Supersonic](https://github.com/dweymouth/supersonic) (Windows/Linux/MacOS, tested on Windows) [9]
 - [Tauon Music Box](https://github.com/Taiko2k/TauonMusicBox) (Windows/Linux, tested on Windows)
