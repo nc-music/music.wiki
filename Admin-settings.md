@@ -10,15 +10,15 @@ Large album cover images are down-scaled to this size on the server before provi
 
 ### music.relay_podcast_stream
 
-When enabled, the podcast audio streams are relayed to the web browser via the cloud server. When disabled, the web browser plays the streams directly from their original source. In the latter case, the source needs to be allowed by the setting `music.allowed_stream_src`. The default is `true`.
+When enabled, the podcast audio streams are relayed to the web browser via the cloud server. When disabled, the web browser plays the streams directly from their original source. In the latter case, the source needs to be allowed by the setting [`music.allowed_stream_src`](#music.allowed_stream_src). The default is `true`.
 
 ### music.relay_radio_stream
 
-When enabled, the internet radio audio streams are relayed to the web browser via the cloud server. When disabled, the web browser plays the streams directly from their original source. In the latter case, the source needs to be allowed by the setting `music.allowed_stream_src`. The default is `true`.
+When enabled, the internet radio audio streams are relayed to the web browser via the cloud server. When disabled, the web browser plays the streams directly from their original source. In the latter case, the source needs to be allowed by the setting [`music.allowed_stream_src`](#music.allowed_stream_src). The default is `true`.
 
 ### music.relay_radio_stream_on_share
 
-Like `music.relay_radio_stream` but affects only playlist files in link-shared folders. The default is to use the value of  `music.relay_radio_stream`.
+Like [`music.relay_radio_stream`](#music.relay_radio_stream) but affects only playlist files in link-shared folders. The default is to use the value of [`music.relay_radio_stream`](#music.relay_radio_stream).
 
 ### music.enable_radio_hls
 
@@ -26,7 +26,7 @@ Enable streaming HLS-type radio stations. These are always relayed via the cloud
 
 ### music.enable_radio_hls_on_share
 
-Like `music.enable_radio_hls` but affects only playlist files in link-shared folders. The default is to use the value of  `music.enable_radio_hls`.
+Like [`music.enable_radio_hls`](#music.enable_radio_hls) but affects only playlist files in link-shared folders. The default is to use the value of  [`music.enable_radio_hls`](#music.enable_radio_hls).
 
 ### music.allowed_stream_src
 
