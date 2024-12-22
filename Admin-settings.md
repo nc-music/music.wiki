@@ -6,7 +6,7 @@ To see the artist biography and other information from Last.fm in the details vi
 
 ### music.cover_size
 
-Large album cover images are down-scaled to this size on the server before providing them for the web browser or the Subsonic/Ampache client. Smaller images are not up-scaled. The default size is 380 pixels. The value should be given as a single integer.
+Large album cover images are down-scaled to this size on the server before providing them for the web browser or the Subsonic/Ampache client. Smaller images are not up-scaled. The default size is `380` pixels. The value should be given as a single integer.
 
 ### music.relay_podcast_stream
 
