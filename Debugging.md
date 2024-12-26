@@ -8,5 +8,5 @@ To get maximum amount of logging while debugging a problem, follow these steps
 
 Alternatively, you may activate the debug level logging by entering the following options to your `config.php` file:
   
-    'loglevel' => 1,
+    'loglevel' => 0,
 
