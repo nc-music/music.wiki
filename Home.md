@@ -4,7 +4,7 @@
 
 [Last.fm](https://github.com/owncloud/music/wiki/Setting-up-Last.fm-connection)
 
-[Debugging and resetting the database](https://github.com/owncloud/music/wiki/Debugging-and-resetting-the-database)
+[Debugging](https://github.com/owncloud/music/wiki/Debugging)
 
 [Commands](https://github.com/owncloud/music/wiki/Commands)
 
