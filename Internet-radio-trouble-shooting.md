@@ -1,3 +1,9 @@
 The following is valid for the (forthcoming) **Music v2.1.0**.
 
 There are many configuration possibilities available for the cloud admins which influence the behavior of the external audio streams (aka Internet radio channels). However, using the default settings should be the most trouble-free option and give the best compatibility with little hassle. If using the default settings and some stream does not play, then the first thing to check is if that stream works on any other player. For many streams, it's possible to play them directly in the web browser by pasting the stream URL to the address bar. For the other working streams, it's usually possible to play them using the [VLC](https://www.videolan.org/) player. If you find a stream which doesn't work on the Music app but works somewhere else, then feel free to [report an issue](https://github.com/owncloud/music/issues).
+
+### Considerations with non-default [settings](https://github.com/owncloud/music/wiki/Admin-settings)
+
+1. In case [music.relay_radio_stream](https://github.com/owncloud/music/wiki/Admin-settings#musicrelay_radio_stream) is disabled, the playback of "normal" audio streams (i.e. not HLS-type) works so that the web browser streams the audio directly from the origin source URL. There are two typical reasons which may cause this to fail:
+    1. The origin URL has not been whitelisted using the configuration key [music.allowed_stream_src](https://github.com/owncloud/music/wiki/Admin-settings#musicallowed_stream_src). If this is the case, the browser Content-Security-Policy will block the streaming.
+    2. You have a secure HTTPS connection to your cloud bu the stream source URL uses plain HTTP. All modern web browsers block such "mixed access" by default. You may be able to enable "less secure content" from the page-specific settings of your browser.
