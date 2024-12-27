@@ -6,4 +6,4 @@
 
 [Debugging](https://github.com/owncloud/music/wiki/Debugging)
 
-[Commands](https://github.com/owncloud/music/wiki/Commands)
+[Command line (occ)](https://github.com/owncloud/music/wiki/Commands)
