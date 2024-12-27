@@ -1,6 +1,10 @@
 The following is valid for the (forthcoming) **Music v2.1.0**.
 
-There are many configuration possibilities available for the cloud admins which influence the behavior of the external audio streams (aka Internet radio channels). However, using the default settings should be the most trouble-free option and give the best compatibility with little hassle. If using the default settings and some stream does not play, then the first thing to check is if that stream works on any other player. For many streams, it's possible to play them directly in the web browser by pasting the stream URL to the address bar. For the other working streams, it's usually possible to play them using the [VLC](https://www.videolan.org/) player. If you find a stream which doesn't work on the Music app but works somewhere else, then feel free to [report an issue](https://github.com/owncloud/music/issues).
+There are a few configuration possibilities available for the cloud admins which influence the behavior of the external audio streams (aka Internet radio channels). However, using the default settings should be the most trouble-free option and give the best compatibility with little hassle. 
+
+If using the default settings and some stream does not play, then the first thing to check is if that stream works on any other player. For many streams, it's possible to play them directly in the web browser by pasting the stream URL to the address bar. For the other working streams, it's usually possible to play them using the [VLC](https://www.videolan.org/) player. When a stream fails to play, it's also worth checking the browser development console for any hints. On most desktop browsers, this can be opened with the F12 key.
+
+If you find a stream which doesn't work on the Music app but works using VLC or the browser directly, then feel free to [report an issue](https://github.com/owncloud/music/issues).
 
 ### Considerations with non-default [settings](https://github.com/owncloud/music/wiki/Admin-settings)
 
