@@ -7,5 +7,3 @@
 [Debugging](https://github.com/owncloud/music/wiki/Debugging)
 
 [Commands](https://github.com/owncloud/music/wiki/Commands)
-
-[How To Install](https://github.com/owncloud/music/wiki/How-To-Install)
