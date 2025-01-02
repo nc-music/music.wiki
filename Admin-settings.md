@@ -1,4 +1,4 @@
-The following keys may be defined in the file `<cloud root>/config/config.php` for server-wide settings of the Music app. This description is valid for (forthcoming) **Music v2.1.0**. On older versions, some of the keys are not present and some have different default values.
+The following keys may be defined in the file `<cloud root>/config/config.php` for server-wide settings of the Music app. This description is valid for **Music v2.1.0**. On older versions, some of the keys are not present and some have different default values.
 
 ### music.lastfm_api_key
 
