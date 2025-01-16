@@ -14,7 +14,7 @@ When enabled, the podcast audio streams are relayed to the web browser via the c
 
 ### music.relay_radio_stream
 
-When enabled, the internet radio audio streams are relayed to the web browser via the cloud server. When disabled, the web browser plays the streams directly from their original source. In the latter case, the source needs to be allowed by the setting [`musicallowed_stream_src`](#musicallowed_stream_src). The default is `true`.
+When enabled, the internet radio audio streams are relayed to the web browser via the cloud server. When disabled, the web browser plays the streams directly from their original source. In the latter case, the source needs to be allowed by the setting [`music.allowed_stream_src`](#musicallowed_stream_src). The default is `true`.
 
 ### music.relay_radio_stream_on_share
 
