@@ -12,16 +12,17 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Subtracks](https://play.google.com/store/apps/details?id=com.subtracks) (Android) [6]
 - [SonicLair](https://play.google.com/store/apps/details?id=tech.logica10.soniclair) (Android) [7]
 - [Symfonium](https://symfonium.app/) (Android) [8]
+- [Tempo](https://github.com/CappielloAntonio/tempo) (Android) [9]
 - [Clementine](https://www.clementine-player.org/) (Windows/Linux/MacOS, tested on Windows)
 - [Feishin](https://github.com/jeffvli/feishin/releases) (Windows/Linux/MacOS, tested on Windows)
 - [sonixd](https://github.com/jeffvli/sonixd/releases) (Windows/Linux/MacOS, tested on Windows, superseded by Feishin)
 - [Strawberry Music Player](https://www.strawberrymusicplayer.org/#) (Windows/Linux/MacOS, tested on Windows)
-- [Supersonic](https://github.com/dweymouth/supersonic) (Windows/Linux/MacOS, tested on Windows) [9]
+- [Supersonic](https://github.com/dweymouth/supersonic) (Windows/Linux/MacOS, tested on Windows) [10]
 - [Tauon Music Box](https://github.com/Taiko2k/TauonMusicBox) (Windows/Linux, tested on Windows)
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS)
-- [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [10]
-- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [11]
-- [Jamstash](https://github.com/tsquillario/Jamstash) (web browser) [12]
+- [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [11]
+- [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [12]
+- [Jamstash](https://github.com/tsquillario/Jamstash) (web browser) [13]
 - [Airsonic (refix)](https://github.com/tamland/airsonic-refix) (web browser)
 
 The following app has been previously compatible but seemed to be no longer available on 2022-11-27:
@@ -43,10 +44,12 @@ The following app has been previously compatible but seemed to be no longer avai
 
 [8] Select "Legacy authentication"
 
-[9] Select "Use legacy authentication"
+[9] Select "Low security"
 
-[10] The option to disable the token authentication must be selected
+[10] Select "Use legacy authentication"
 
-[11] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+[11] The option to disable the token authentication must be selected
 
-[12] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. On Music app versions older than 1.7.0 you may experience infinite redirection problem if Jamstash is not served from the same server which is running the ownCloud/Nextcloud instance.
+[12] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
+
+[13] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. On Music app versions older than 1.7.0 you may experience infinite redirection problem if Jamstash is not served from the same server which is running the ownCloud/Nextcloud instance.
