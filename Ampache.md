@@ -12,7 +12,7 @@ The following Ampache client applications have been tested to be compatible with
 
 [1] Requires Music v1.9.0 or newer. Ample v3 requires Music v1.11.0 or newer.
 
-[2] Fork of Ample specifically targeting ownCloud/Nextcloud Music. Unlike in the other clients, the server address shouldn't be copied from the Settings page of Music but the plain address of your cloud should be used. For example, if the full address shown on Settings is "https://somedomain.net/nextcloud/index.php/apps/music/ampache", then the address to give to Ample.fm is "somedomain.net/nextcloud/index.php".
+[2] Fork of Ample specifically targeting ownCloud/Nextcloud Music. Unlike in the other clients, the server address shouldn't be copied from the Settings page of Music but the plain address of your cloud should be used. For example, if the full address shown on Settings is `https://somedomain.net/nextcloud/index.php/apps/music/ampache`, then the address to give to Ample.fm is `somedomain.net/nextcloud/index.php`.
 
 [3] Requires Music v1.9.0 or newer. When checked 2023-10-14, the latest Foam release v0.6.2-beta had a [bug](https://github.com/Andrew-McGee/foam/issues/14) breaking the compatibility but it was fixed in the main branch
 
