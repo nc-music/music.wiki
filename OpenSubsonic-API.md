@@ -2,7 +2,7 @@ The original [Subsonic API](https://www.subsonic.org/pages/api.jsp) reached its 
 
 [OpenSubsonic API](https://opensubsonic.netlify.app/docs/) is an open source initiative to create backward-compatible extensions for the original Subsonic API. It's supported by several servers and clients and being actively developed. The Subsonic server back-end in the ownCloud Music app supports some of these extensions.
 
-### Extensions supported in Music v2.1.0
+### Extensions supported in Music v2.1.3
 
 - All [subsonic-response](https://opensubsonic.netlify.app/docs/responses/subsonic-response/) objects have the added fields `openSubsonic`, `type`, and `serverVersion`
   * `type` is either "owncloud music" or "nextcloud music", depending on the host cloud
@@ -15,6 +15,7 @@ The original [Subsonic API](https://www.subsonic.org/pages/api.jsp) reached its 
 - Endpoint [`getLyricsBySongId`](https://opensubsonic.netlify.app/docs/endpoints/getlyricsbysongid/)
   * The `lang` field is always returned as "xxx"
   * The `offset` field is always returned as 0 because the timestamps returned are already adjusted with the offset by the Music app
+- Endpoint [`getPodcastEpisode`](https://opensubsonic.netlify.app/docs/endpoints/getpodcastepisode/)
 - The response type [`Child`](https://opensubsonic.netlify.app/docs/responses/child/) has the added fields `played` and `sortName`
 - The response type [`AlbumID3`](https://opensubsonic.netlify.app/docs/responses/albumid3/) has the added field `sortName`
 - The response type [`AlbumID3WithSongs`](https://opensubsonic.netlify.app/docs/responses/albumid3withsongs/) has the added field `sortName`
