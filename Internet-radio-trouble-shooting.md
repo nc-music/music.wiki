@@ -4,9 +4,9 @@ There are a few configuration possibilities available for the cloud admins which
 
 If using the default settings and some stream does not play, then the first thing to check is if that stream works on any other player. For many streams, it's possible to play them directly in the web browser by pasting the stream URL to the address bar. For the other working streams, it's usually possible to play them using the [VLC](https://www.videolan.org/) media player. When a stream fails to play, it's also worth checking the browser development console for any hints. On most desktop browsers, this can be opened with the F12 key.
 
-If none of the radio streams work on your installation, then a possible cause may be the option `allow_url_fopen` in the configuration file `php.ini`. Make sure there's the line `allow_url_fopen = On` somewhere within the file. Not having this option may cause problems also with some other features of the Music app.
-
 If you find a stream which doesn't work on the Music app but works using VLC or the browser directly, then feel free to [report an issue](https://github.com/owncloud/music/issues).
+
+If none of the radio streams work on your installation, then a possible cause may be the option `allow_url_fopen` in the configuration file `php.ini`. Make sure there's the line `allow_url_fopen = On` somewhere within the file. Not having this option may cause problems also with some other features of the Music app.
 
 ### Considerations with non-default [settings](https://github.com/owncloud/music/wiki/Admin-settings)
 
