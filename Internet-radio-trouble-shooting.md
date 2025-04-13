@@ -1,8 +1,10 @@
 The following is valid for the **Music v2.1.0**.
 
-There are a few configuration possibilities available for the cloud admins which influence the behavior of the external audio streams (aka Internet radio channels). However, using the default settings should be the most trouble-free option and give the best compatibility with little hassle. 
+There are a few configuration possibilities available for the cloud admins which influence the behavior of the external audio streams (aka Internet radio channels). However, using the default settings should usually be the most trouble-free option and give the best compatibility with little hassle. 
 
 If using the default settings and some stream does not play, then the first thing to check is if that stream works on any other player. For many streams, it's possible to play them directly in the web browser by pasting the stream URL to the address bar. For the other working streams, it's usually possible to play them using the [VLC](https://www.videolan.org/) media player. When a stream fails to play, it's also worth checking the browser development console for any hints. On most desktop browsers, this can be opened with the F12 key.
+
+If none of the radio streams work on your installation, then a possible cause may be the option `allow_url_fopen` in the configuration file `php.ini`. Make sure there's the line `allow_url_fopen = On` somewhere within the file. Not having this option may cause problems also with some other features of the Music app.
 
 If you find a stream which doesn't work on the Music app but works using VLC or the browser directly, then feel free to [report an issue](https://github.com/owncloud/music/issues).
 
