@@ -1,4 +1,4 @@
-The following is valid for the **Music v2.1.0**.
+The following is valid for the **Music v2.1.0** and later.
 
 There are a few configuration possibilities available for the cloud admins which influence the behavior of the external audio streams (aka Internet radio channels). However, using the default settings should usually be the most trouble-free option and give the best compatibility with little hassle. 
 
