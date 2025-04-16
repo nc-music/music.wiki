@@ -1,4 +1,4 @@
-The Music app has many commands available in the `occ` command line utility. To list them all, execute (assuming your web-server uses username `www-data`)
+The Music app has many commands available in the `occ` command line utility. To list them all, execute in the root directory of your cloud installation (assuming your web-server uses username `www-data`)
 
     sudo -u www-data php occ music
 
