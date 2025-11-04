@@ -1,3 +1,5 @@
+[Admin settings](https://github.com/owncloud/music/wiki/Admin-settings)
+
 [Ampache](https://github.com/owncloud/music/wiki/Ampache)
 
 [Subsonic](https://github.com/owncloud/music/wiki/Subsonic)
