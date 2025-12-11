@@ -25,9 +25,6 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Jamstash](https://github.com/tsquillario/Jamstash) (web browser) [13]
 - [Airsonic (refix)](https://github.com/tamland/airsonic-refix) (web browser)
 
-The following app has been previously compatible but seemed to be no longer available on 2022-11-27:
-- [Supersonic](https://www.microsoft.com/fi-fi/p/supersonic/9wzdncrdmspv?rtc=1&activetab=pivot:overviewtab) (Windows; not to be mistaken with the more recent application with the same name)
-
 [1] Starting from the DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used as they never send those headers. Versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4).
 
 [2] Works starting from the version 0.5.0. The token/salt authentication should be disabled from the server settings of Audinaut.
