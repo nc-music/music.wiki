@@ -2,7 +2,7 @@ The following keys may be defined in the file `<cloud root>/config/config.php` f
 
 ### music.lastfm_api_key
 
-To see the artist biography and other information from Last.fm in the details view, you need to create an API account with Last.fm. For this, use the [Last.fm form](https://www.last.fm/api/account/create). Only 'Contact email' and 'Application name' need to be filled in the form. You are then provided with an API key which should be used as a value for this key. For more details, see the [tutorial](https://github.com/owncloud/music/wiki/Setting-up-Last.fm-connection).
+To see the artist biography and other information from Last.fm in the details view, you need to create an API account with Last.fm. For this, use the [Last.fm form](https://www.last.fm/api/account/create). Only 'Contact email' and 'Application name' need to be filled in the form. You are then provided with an API key which should be used as a value for this key. For more details, see the [tutorial](https://github.com/owncloud/music/wiki/Setting-up-Last.fm-connection). To allow scrobbling to Last.fm (on Music v2.5.0 and later), also [`music.lastfm_api_secret`](#musiclastfm_api_secret) is needed.
 
 ### music.cover_size
 
