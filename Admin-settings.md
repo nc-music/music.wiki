@@ -44,3 +44,9 @@ The Ampache API major version to use in case the client doesn't specify any vers
 ### music.ampache_session_expiry_time
 
 The Ampache session expiry time in seconds. The default is `6000` and the maximum is `31536000`.
+
+## New in forthcoming Music v2.5.0
+
+### music.lastfm_api_secret
+
+To enable scrobbling to Last.fm, the API secret needs to be configured in addition to [`music.lastfm_api_key`](#musiclastfm_api_key). When both API key and secret are present, the users are allowed to connect their cloud account to their Last.fm account, enabling the scrobbling of their plays to Last.fm.
