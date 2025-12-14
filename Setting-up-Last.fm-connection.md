@@ -7,7 +7,7 @@ To get the API key, first navigate to https://www.last.fm/api/account/create. If
 
 ![Last.fm API key creation form](https://user-images.githubusercontent.com/8565946/104642444-92629100-56b3-11eb-8ba4-aecf7b661310.png)
 
-You don't need to worry about the rest of the fields, but just enter your contact email and the application name and hit `Submit`. The application name given here will be visible to the users when connecting their Last.fm account for scrobbling (in Music v2.5.0 and later).
+You don't need to worry about the rest of the fields, but just enter your contact email and the application name and hit `Submit`. The application name given here will be visible to the users when connecting their Last.fm account for scrobbling, if you decide to enable it (in Music v2.5.0 and later).
 
 After submitting the form, you should be shown a view like this:
 
