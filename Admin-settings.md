@@ -1,8 +1,12 @@
-The following keys may be defined in the file `<cloud root>/config/config.php` for server-wide settings of the Music app. This description is valid for **Music v2.1.0**. On older versions, some of the keys are not present and some have different default values.
+The following keys may be defined in the file `<cloud root>/config/config.php` for server-wide settings of the Music app. This description is valid for **Music v2.5.0**. On older versions, some of the keys are not present and some have different default values.
 
 ### music.lastfm_api_key
 
 To see the artist biography and other information from Last.fm in the details view, you need to create an API account with Last.fm. For this, use the [Last.fm form](https://www.last.fm/api/account/create). Only 'Contact email' and 'Application name' need to be filled in the form. You are then provided with an API key which should be used as a value for this key. For more details, see the [tutorial](https://github.com/owncloud/music/wiki/Setting-up-Last.fm-connection). To allow scrobbling to Last.fm (on Music v2.5.0 and later), also [`music.lastfm_api_secret`](#musiclastfm_api_secret) is needed.
+
+### music.lastfm_api_secret
+
+To enable scrobbling to Last.fm, the API secret needs to be configured in addition to [`music.lastfm_api_key`](#musiclastfm_api_key). When both API key and secret are present, the users are allowed to connect their cloud account to their Last.fm account, enabling the scrobbling of their plays to Last.fm.
 
 ### music.cover_size
 
@@ -44,9 +48,3 @@ The Ampache API major version to use in case the client doesn't specify any vers
 ### music.ampache_session_expiry_time
 
 The Ampache session expiry time in seconds. The default is `6000` and the maximum is `31536000`.
-
-## New in forthcoming Music v2.5.0
-
-### music.lastfm_api_secret
-
-To enable scrobbling to Last.fm, the API secret needs to be configured in addition to [`music.lastfm_api_key`](#musiclastfm_api_key). When both API key and secret are present, the users are allowed to connect their cloud account to their Last.fm account, enabling the scrobbling of their plays to Last.fm.
