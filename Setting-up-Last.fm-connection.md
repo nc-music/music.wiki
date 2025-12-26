@@ -7,13 +7,13 @@ To get the API key, first navigate to https://www.last.fm/api/account/create. If
 
 ![Last.fm API key creation form](https://user-images.githubusercontent.com/8565946/104642444-92629100-56b3-11eb-8ba4-aecf7b661310.png)
 
-You don't need to worry about the rest of the fields, but just enter your contact email and the application name and hit `Submit`. The application name given here will be visible to the users when connecting their Last.fm account for scrobbling, if you decide to enable it (in Music v2.5.0 and later).
+You don't need to worry about the rest of the fields, but just enter your contact email and the application name and hit `Submit`. The application name given here will be visible to the users when connecting their Last.fm account for scrobbling, if you decide to enable it.
 
 After submitting the form, you should be shown a view like this:
 
 ![Last.fm has created a new API key](https://user-images.githubusercontent.com/8565946/104643669-69430000-56b5-11eb-91c8-7d55570e831c.png)
 
-From here, you need at least the long string of letters and numbers after the label "API key". If you want to set up also the scrobbling (Music v2.5.0 or later), then you will need the "Shared secret", too. You can find these values also later by navigating to https://www.last.fm/api/accounts.
+From here, you need at least the long string of letters and numbers after the label "API key". If you want to set up also the scrobbling, then you will need the "Shared secret", too. You can find these values also later by navigating to https://www.last.fm/api/accounts.
 
 ## 2. Inserting the API key to your config file
 
@@ -23,7 +23,7 @@ Once you have the file open, you need to add a new key-value pair to the file, u
 ```
 'music.lastfm_api_key' => 'c5bdc58a62113d1fa78fca85a712b18a',
 ```
-If you want to allow the scrobbling (Music v2.5.0 or later), then in addition add the API secret like
+If you want to allow the scrobbling, then in addition add the API secret like
 ```
 'music.lastfm_api_secret' => 'c5bdc512ac5a367fe014553ab5365cf9',
 ```
@@ -37,4 +37,4 @@ You should now be all set up. You shall find data from Last.fm by clicking the "
 
 Last.fm data about artists is provided also via the [Subsonic](https://github.com/owncloud/music/wiki/Subsonic) API; at least the DSub client application can utilize this data.
 
-If you enabled the scrobbling (Music v2.5.0 and later), the users will now find the button to connect their Last.fm account from the Music app Settings view under the section "Last.fm Integration".
+If you enabled the scrobbling, the users will now find the button to connect their Last.fm account from the Music app Settings view under the section "Last.fm Integration".
