@@ -2,11 +2,11 @@ The following keys may be defined in the file `<cloud root>/config/config.php` f
 
 ### music.lastfm_api_key
 
-To see the artist biography and other information from Last.fm in the details view, you need to create an API account with Last.fm. For this, use the [Last.fm form](https://www.last.fm/api/account/create). Only 'Contact email' and 'Application name' need to be filled in the form. You are then provided with an API key which should be used as a value for this key. For more details, see the [tutorial](https://github.com/owncloud/music/wiki/Setting-up-Last.fm-connection). To allow scrobbling to Last.fm (on Music v2.5.0 and later), also [`music.lastfm_api_secret`](#musiclastfm_api_secret) is needed.
+To see the artist biography and other information from Last.fm in the details view, you need to create an API account with Last.fm. For this, use the [Last.fm form](https://www.last.fm/api/account/create). Only 'Contact email' and 'Application name' need to be filled in the form. You are then provided with an API key which should be used as a value for this key. For more details, see the [tutorial](https://github.com/owncloud/music/wiki/Setting-up-Last.fm-connection). To allow scrobbling to Last.fm, also [`music.lastfm_api_secret`](#musiclastfm_api_secret) is needed.
 
 ### music.lastfm_api_secret
 
-To enable scrobbling to Last.fm, the API secret needs to be configured in addition to [`music.lastfm_api_key`](#musiclastfm_api_key). When both API key and secret are present, the users are allowed to connect their cloud account to their Last.fm account, enabling the scrobbling of their plays to Last.fm.
+To enable scrobbling to Last.fm, the API secret needs to be configured in addition to [`music.lastfm_api_key`](#musiclastfm_api_key). When both API key and secret are present, the users are allowed to connect their cloud account to their Last.fm account, enabling the scrobbling of their plays to Last.fm. *New in Music v2.5.0.*
 
 ### music.cover_size
 
