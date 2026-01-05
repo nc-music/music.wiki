@@ -13,6 +13,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [SonicLair](https://play.google.com/store/apps/details?id=tech.logica10.soniclair) (Android) [7]
 - [Symfonium](https://symfonium.app/) (Android) [8]
 - [Tempo](https://github.com/CappielloAntonio/tempo) (Android) [9]
+- [Tempus](https://github.com/eddyizm/tempus) (Android, fork of Tempo) [9]
 - [Clementine](https://www.clementine-player.org/) (Windows/Linux/MacOS, tested on Windows)
 - [Feishin](https://github.com/jeffvli/feishin/releases) (Windows/Linux/MacOS, tested on Windows)
 - [sonixd](https://github.com/jeffvli/sonixd/releases) (Windows/Linux/MacOS, tested on Windows, superseded by Feishin)
