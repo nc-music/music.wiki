@@ -17,7 +17,7 @@ From here, you need at least the long string of letters and numbers after the la
 
 ## 2. Inserting the API key to your config file
 
-After you have the Last.fm API key, you should add it to the config file of your cloud instance. If, for example, you have installed ownCloud to `/var/www/html/owncloud`, the settings file can be found from `/var/www/html/owncloud/config/config.php`. For Nextcloud, the path is the same, just substitute `owncloud` with `nextcloud`.
+After you have the Last.fm API key, you should add it to the config file of your cloud instance. If, for example, you have installed Nextcloud to `/var/www/html/nextcloud`, the settings file can be found from `/var/www/html/nextcloud/config/config.php`.
 
 Once you have the file open, you need to add a new key-value pair to the file, using the previously obtained API key. It should look something like
 ```
@@ -35,6 +35,6 @@ If you want to allow the scrobbling, then in addition add the API secret like
 
 You should now be all set up. You shall find data from Last.fm by clicking the "i" icon after any artist or album name in the Albums view of the Music app. There is information available about almost any artist you can imagine and about a great number of albums, too.
 
-Last.fm data about artists is provided also via the [Subsonic](https://github.com/owncloud/music/wiki/Subsonic) API; at least the DSub client application can utilize this data.
+Last.fm data about artists is provided also via the [[Subsonic]] API; at least the DSub client application can utilize this data.
 
 If you enabled the scrobbling, the users will now find the button to connect their Last.fm account from the Music app Settings view under the section "Last.fm Integration".
