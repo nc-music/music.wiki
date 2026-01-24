@@ -1,4 +1,4 @@
-The Music app contains an Ampache compatible server. Below, you can find a list of API clients which have been tested to be compatible with it. Feel free to supplement the list if you know any more working clients. For any incompatible clients, you may report an [issue](https://github.com/owncloud/music/issues) and it's possible that the compatibility may be fixed.
+The Music app contains an Ampache compatible server. Below, you can find a list of API clients which have been tested to be compatible with it. Feel free to supplement the list if you know any more working clients. For any incompatible clients, you may report an [issue](https://github.com/nc-music/music/issues) and it's possible that the compatibility may be fixed.
 
 The following Ampache client applications have been tested to be compatible with the Music app v1.11.0:
 
@@ -30,5 +30,3 @@ The following client applications have been earlier tested to be compatible but 
 - [Power Ampache](https://f-droid.org/en/packages/com.antoniotari.reactiveampacheapp/) (Android)
 - [Tomahawk](https://github.com/tomahawk-player/tomahawk) with the Ampache plugin (abandoned, multi-platform, tested on Windows 10)
 - [AMPlayer](https://chrome.google.com/webstore/detail/amplayer/fgmlgjpjedpnhbbpahgcknnjkhlbjhgp) (Chrome plugin, no longer works on recent Chrome versions)
-
-HISTORICAL NOTE: The Ampache API doesn't work on Nextcloud versions 20.0.0 - 20.0.4 because of the issue https://github.com/nextcloud/server/issues/23544.
