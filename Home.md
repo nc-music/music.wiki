@@ -1,11 +1,11 @@
 [[Admin settings]]
 
-[Ampache](https://github.com/owncloud/music/wiki/Ampache)
+[[Ampache]]
 
-[Subsonic](https://github.com/owncloud/music/wiki/Subsonic)
+[[Subsonic]]
 
-[Last.fm](https://github.com/owncloud/music/wiki/Setting-up-Last.fm-connection)
+[Last.fm](Setting-up-Last.fm-connection)
 
-[Debugging](https://github.com/owncloud/music/wiki/Debugging)
+[[Debugging]]
 
-[Command line (occ)](https://github.com/owncloud/music/wiki/Commands)
+[Command line (occ)](Commands)
