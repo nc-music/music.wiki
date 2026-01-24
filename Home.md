@@ -1,4 +1,4 @@
-[Admin settings](https://github.com/owncloud/music/wiki/Admin-settings)
+[[Admin settings]]
 
 [Ampache](https://github.com/owncloud/music/wiki/Ampache)
 
