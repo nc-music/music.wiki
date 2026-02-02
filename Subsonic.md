@@ -1,6 +1,6 @@
 The Music app has supported also the Subsonic interface starting from version 0.11.0, and the support has gradually improved in the next versions. There are many Subsonic compatible client applications but not all of them work with the Music app or at all. 
 
-If the client app offers an option to use token/salt authentication, it should be disabled. Or if the option mentions "plain text authentication" or "legacy authentication", then it should be enabled. The option may also be called something like "LDAP support" in which case it should be enabled (ownCloud Music does not support token/salt authentication and neither does the original Subsonic server in case LDAP is being used).
+If the client app offers an option to use token/salt authentication, it should be disabled. Or if the option mentions "plain text authentication" or "legacy authentication", then it should be enabled. The option may also be called something like "LDAP support" in which case it should be enabled (Nextcloud Music does not support token/salt authentication and neither does the original Subsonic server in case LDAP is being used).
 
 This is a list of Subsonic clients which have been tested to be compatible with the recent versions of the Music app:
 - [Subsonic Music Streamer](https://play.google.com/store/apps/details?id=net.sourceforge.subsonic.androidapp&hl=en) (Android)
@@ -51,4 +51,4 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 
 [12] The app can use both Subsonic and Ampache APIs. Using Ampache API is recommended, but it requires Music app v0.15.1 or higher.
 
-[13] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. On Music app versions older than 1.7.0 you may experience infinite redirection problem if Jamstash is not served from the same server which is running the ownCloud/Nextcloud instance.
+[13] With Music app versions prior to 1.0.2, you need to change the `Protocol` to `json` in the Jamstash settings for the music playback and album art loading to work. On Music app versions older than 1.7.0 you may experience infinite redirection problem if Jamstash is not served from the same server which is running the Nextcloud instance.
