@@ -5,7 +5,7 @@ The original [Subsonic API](https://www.subsonic.org/pages/api.jsp) reached its 
 ### Extensions supported in Music v2.5.0
 
 - All [subsonic-response](https://opensubsonic.netlify.app/docs/responses/subsonic-response/) objects have the added fields `openSubsonic`, `type`, and `serverVersion`
-  * `type` is either "owncloud music" or "nextcloud music", depending on the host cloud
+  * `type` is "nextcloud music"
 - New authentication mechanism [apiKeyAuthentication](https://opensubsonic.netlify.app/docs/extensions/apikeyauth/):
   * The client may pass the argument `apiKey` instead of `u` and `p`
   * Endpoint [`tokenInfo`](https://opensubsonic.netlify.app/docs/endpoints/tokeninfo/) may be used to get the user name matching the apiKey
