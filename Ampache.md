@@ -3,7 +3,7 @@ The Music app contains an Ampache compatible server. Below, you can find a list 
 The following Ampache client applications have been tested to be compatible with the Music app v1.11.0:
 
 - [Ample](https://github.com/mitchray/ample) (Web browser) [1]
-- [Ample.fm](https://github.com/rstefko/ample.fm) (Web browser) [2] 
+- [Ample.fm](https://www.romanstefko.com/ample-fm/) (Web browser or iOS) [2] 
 - [Foam](https://github.com/Andrew-McGee/foam) (Web browser) [3]
 - [Power Ampache 2](https://github.com/icefields/Power-Ampache-2) (Android) [4]
 - [Amproid](https://play.google.com/store/apps/details?id=com.pppphun.amproid&hl=en_GB) (Android) [5]
