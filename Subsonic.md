@@ -22,10 +22,12 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Tauon Music Box](https://github.com/Taiko2k/TauonMusicBox) (Windows/Linux, tested on Windows)
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS)
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [11]
+- [Nautiline](https://apps.apple.com/us/app/nautiline-opensubsonic-client/id6755918140) (iOS)
 - [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [12]
 - [Jamstash](https://github.com/tsquillario/Jamstash) (web browser) [13]
 - [Airsonic (refix)](https://github.com/tamland/airsonic-refix) (web browser)
 - [Airdrome](https://github.com/JPGuillemin/Airdrome) (web browser)
+- [tinysub](https://devins.page/tinysub) (web browser)
 
 [1] Starting from the DSub version 5.5.1, there is a server option "Authorization Basic headers" which must be *unselected*. Also versions 5.3.2 and older can be used as they never send those headers. Versions in the range [5.3.3, 5.5.0] cannot be used, unless you apply a [bit clumsy workaround](https://github.com/owncloud/music/wiki/Subsonic,-Workaround-for-using-DSub-5.4.4).
 
