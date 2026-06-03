@@ -2,7 +2,7 @@ The original [Subsonic API](https://www.subsonic.org/pages/api.jsp) reached its 
 
 [OpenSubsonic API](https://opensubsonic.netlify.app/docs/) is an open source initiative to create backward-compatible extensions for the original Subsonic API. It's supported by several servers and clients and being actively developed. The Subsonic server back-end in the Nextcloud Music app supports some of these extensions.
 
-### Extensions supported in Music v3.1.0
+### Extensions supported in Nextcloud Music v3.1.0
 
 - All [subsonic-response](https://opensubsonic.netlify.app/docs/responses/subsonic-response/) objects have the added fields `openSubsonic`, `type`, and `serverVersion`
   * `type` is "nextcloud music"
