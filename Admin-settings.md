@@ -1,4 +1,4 @@
-The following keys may be defined in the file `<cloud root>/config/config.php` for server-wide settings of the Music app. This description is valid for **Music v2.5.0**. On older versions, some of the keys are not present and some have different default values.
+The following keys may be defined in the file `<cloud root>/config/config.php` for server-wide settings of the Music app. This description is valid for **Music v2.5.0** and later. On older versions, some of the keys are not present and some have different default values.
 
 ### music.lastfm_api_key
 
@@ -6,7 +6,7 @@ To see the artist biography and other information from Last.fm in the details vi
 
 ### music.lastfm_api_secret
 
-To enable scrobbling to Last.fm, the API secret needs to be configured in addition to [`music.lastfm_api_key`](#musiclastfm_api_key). When both API key and secret are present, the users are allowed to connect their cloud account to their Last.fm account, enabling the scrobbling of their plays to Last.fm. *New in Music v2.5.0.*
+To enable scrobbling to Last.fm, the API secret needs to be configured in addition to [`music.lastfm_api_key`](#musiclastfm_api_key). When both API key and secret are present, the users are allowed to connect their Nextcloud account to their Last.fm account, enabling the scrobbling of their music listening to Last.fm. *New in Music v2.5.0.*
 
 ### music.cover_size
 
