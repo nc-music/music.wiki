@@ -25,7 +25,7 @@ Once you have the file open, you need to add a new key-value pair to the file, u
 ```
 If you want to allow the scrobbling, then in addition add the API secret like
 ```
-'music.lastfm_api_secret' => 'c5bdc512ac5a367fe014553ab5365cf9',
+'music.lastfm_api_secret' => '73f3b0512ac5a367fe014553ab5365cf',
 ```
 
 (note: the API key and secret shown above are not actual working alternatives)
