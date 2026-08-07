@@ -48,3 +48,25 @@ The Ampache API major version to use in case the client doesn't specify any vers
 ### music.ampache_session_expiry_time
 
 The Ampache session expiry time in seconds. The default is `6000` and the maximum is `31536000`.
+
+## Forthcoming new settings in Music v3.2.0
+
+### music.default_volume
+
+The default volume to use when the previous user setting cannot be restored. Range `1`..`100`, default `50`.
+
+### music.tag_enabled_id3v1
+
+Enable scanning of the ID3v1.x tags. Default `false`.
+
+### music.tag_enabled_id3v2
+
+Enable scanning of the ID3v2.x tags. Default `true`.
+
+### music.tag_enabled_lyrics3
+
+Enable scanning of the Lyrics3 tags. Default `false`.
+
+### music.tag_enabled_ape
+
+Enable scanning of the APE tags. Default `true`.
