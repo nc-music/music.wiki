@@ -24,6 +24,14 @@ When enabled, the internet radio audio streams are relayed to the web browser vi
 
 Like [`music.relay_radio_stream`](#musicrelay_radio_stream) but affects only playlist files in link-shared folders. The default is to use the value of [`music.relay_radio_stream`](#musicrelay_radio_stream).
 
+### music.relay_radio_stream_on_api
+
+Like [`music.relay_radio_stream`](#musicrelay_radio_stream) but affects the Ampache API clients. The default is to use the value of [`music.relay_radio_stream`](#musicrelay_radio_stream). *New in Music v3.2.0.*
+
+### music.relay_podcast_stream_on_api
+
+Like [`music.relay_podcast_stream`](#musicrelay_podcast_stream) but affects the Ampache API clients. The default is to use the value of [`music.relay_podcast_stream`](#musicrelay_podcast_stream). *New in Music v3.2.0.*
+
 ### music.enable_radio_hls
 
 Enable streaming HLS-type radio stations. These are always relayed via the cloud server. Default is `true`. When enabled, the sources `data:` and `blob:` will be added to the Content-Security-Policy header [media-src](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/media-src).
