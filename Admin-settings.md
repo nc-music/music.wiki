@@ -1,4 +1,4 @@
-The following keys may be defined in the file `<cloud root>/config/config.php` for server-wide settings of the Music app. This description is valid for **Music v2.5.0** and later. On older versions, some of the keys are not present and some have different default values.
+The following keys may be defined in the file `<cloud root>/config/config.php` for server-wide settings of the Music app. This description is valid for **Music v3.2.0** and later. On older versions, some of the keys are not present and some have different default values.
 
 ### music.lastfm_api_key
 
@@ -49,24 +49,22 @@ The Ampache API major version to use in case the client doesn't specify any vers
 
 The Ampache session expiry time in seconds. The default is `6000` and the maximum is `31536000`.
 
-## Forthcoming new settings in Music v3.2.0
-
 ### music.default_volume
 
-The default volume to use when the previous user setting cannot be restored. Range `1`..`100`, default `50`.
+The default volume to use when the previous user setting cannot be restored. Range `1`..`100`, default `50`. *New in Music v3.2.0.*
 
 ### music.tag_enabled_id3v1
 
-Enable scanning of the ID3v1.x tags. Default `false`.
+Enable scanning of the ID3v1.x tags. Default `false`. *New in Music v3.2.0.*
 
 ### music.tag_enabled_id3v2
 
-Enable scanning of the ID3v2.x tags. Default `true`.
+Enable scanning of the ID3v2.x tags. Default `true`. *New in Music v3.2.0.*
 
 ### music.tag_enabled_lyrics3
 
-Enable scanning of the Lyrics3 tags. Default `false`.
+Enable scanning of the Lyrics3 tags. Default `false`. *New in Music v3.2.0.*
 
 ### music.tag_enabled_ape
 
-Enable scanning of the APE tags. Default `true`.
+Enable scanning of the APE tags. Default `true`. *New in Music v3.2.0.*
