@@ -2,7 +2,7 @@ The original [Subsonic API](https://www.subsonic.org/pages/api.jsp) reached its 
 
 [OpenSubsonic API](https://opensubsonic.netlify.app/docs/) is an open source initiative to create backward-compatible extensions for the original Subsonic API. It's supported by several servers and clients and being actively developed. The Subsonic server back-end in the Nextcloud Music app supports some of these extensions.
 
-### Extensions supported in Nextcloud Music v3.1.0
+### Extensions supported in Nextcloud Music v3.2.0
 
 - All [subsonic-response](https://opensubsonic.netlify.app/docs/responses/subsonic-response/) objects have the added fields `openSubsonic`, `type`, and `serverVersion`
   * `type` is "nextcloud music"
@@ -17,7 +17,6 @@ The original [Subsonic API](https://www.subsonic.org/pages/api.jsp) reached its 
   * The `offset` field is always returned as 0 because the timestamps returned are already adjusted with the offset by the Music app
 - Endpoint [`getPodcastEpisode`](https://opensubsonic.netlify.app/docs/endpoints/getpodcastepisode/)
 - Endpoints [`getPlayQueueByIndex`](https://opensubsonic.netlify.app/docs/endpoints/getplayqueuebyindex/) and [`savePlayQueueByIndex`](https://opensubsonic.netlify.app/docs/endpoints/saveplayqueuebyindex/)
-- The response type [`Child`](https://opensubsonic.netlify.app/docs/responses/child/) has the added fields `played`, `sortName`, and `mediaType`
-- The response type [`AlbumID3`](https://opensubsonic.netlify.app/docs/responses/albumid3/) has the added fields `sortName` and `genres`
-- The response type [`AlbumID3WithSongs`](https://opensubsonic.netlify.app/docs/responses/albumid3withsongs/) has the added fields `sortName` and `genres`
-- The response type [`ArtistID3`](https://opensubsonic.netlify.app/docs/responses/artistid3/) has the added field `sortName` and `roles`
+- The response type [`Child`](https://opensubsonic.netlify.app/docs/responses/child/) has the added fields `played`, `sortName`, `mediaType`, `bpm`, `displayComposer`, `contributors[role='composer']`, `comment`, `musicBrainzId`, `replayGain`, `samplingRate`
+- The response types [`AlbumID3`](https://opensubsonic.netlify.app/docs/responses/albumid3/) and [`AlbumID3WithSongs`](https://opensubsonic.netlify.app/docs/responses/albumid3withsongs/) have the added fields `sortName`, `genres`, `musicBrainzId`, `isCompiation`, `recordLabels`
+- The response type [`ArtistID3`](https://opensubsonic.netlify.app/docs/responses/artistid3/) has the added field `sortName`, `roles`, `musicBrainzId`
