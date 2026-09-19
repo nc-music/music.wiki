@@ -19,4 +19,4 @@ The original [Subsonic API](https://www.subsonic.org/pages/api.jsp) reached its 
 - Endpoints [`getPlayQueueByIndex`](https://opensubsonic.netlify.app/docs/endpoints/getplayqueuebyindex/) and [`savePlayQueueByIndex`](https://opensubsonic.netlify.app/docs/endpoints/saveplayqueuebyindex/)
 - The response type [`Child`](https://opensubsonic.netlify.app/docs/responses/child/) has the added fields `played`, `sortName`, `mediaType`, `bpm`, `displayComposer`, `contributors[role='composer']`, `comment`, `musicBrainzId`, `replayGain`, `samplingRate`
 - The response types [`AlbumID3`](https://opensubsonic.netlify.app/docs/responses/albumid3/) and [`AlbumID3WithSongs`](https://opensubsonic.netlify.app/docs/responses/albumid3withsongs/) have the added fields `sortName`, `genres`, `musicBrainzId`, `isCompiation`, `recordLabels`
-- The response type [`ArtistID3`](https://opensubsonic.netlify.app/docs/responses/artistid3/) has the added field `sortName`, `roles`, `musicBrainzId`
+- The response type [`ArtistID3`](https://opensubsonic.netlify.app/docs/responses/artistid3/) has the added fields `sortName`, `roles`, `musicBrainzId`
