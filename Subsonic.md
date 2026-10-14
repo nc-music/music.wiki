@@ -23,6 +23,7 @@ This is a list of Subsonic clients which have been tested to be compatible with 
 - [Soundwaves](https://www.tellini.org/products/ios/soundwaves/) (iOS)
 - [play:Sub](http://michaelsapps.dk/playsubapp/) (iOS) [11]
 - [Nautiline](https://apps.apple.com/us/app/nautiline-opensubsonic-client/id6755918140) (iOS)
+- [RoadSonic](https://www.roadsonic.com/) (iOS)
 - [SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) (Garmin watch) [12]
 - [Jamstash](https://github.com/tsquillario/Jamstash) (web browser) [13]
 - [Airsonic (refix)](https://github.com/tamland/airsonic-refix) (web browser)
