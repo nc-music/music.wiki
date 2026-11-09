@@ -5,6 +5,7 @@ If the client app offers an option to use token/salt authentication, it should b
 This is a list of Subsonic clients which have been tested to be compatible with the recent versions of the Music app:
 - [Subsonic Music Streamer](https://play.google.com/store/apps/details?id=net.sourceforge.subsonic.androidapp&hl=en) (Android)
 - [DSub](https://f-droid.org/en/packages/github.daneren2005.dsub/) (Android) [1]
+- [DSub2000](https://f-droid.org/en/packages/github.paroj.dsub2000/) (Android, actively maintained fork of DSub)
 - [Audinaut](https://f-droid.org/packages/net.nullsum.audinaut/) (Android) [2]
 - [Ultrasonic](https://f-droid.org/en/packages/org.moire.ultrasonic/) (Android) [3]
 - [Substreamer](https://play.google.com/store/apps/details?id=com.ghenry22.substream2) (Android) [4]
