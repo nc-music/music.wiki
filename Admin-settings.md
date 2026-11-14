@@ -44,6 +44,9 @@ Like [`music.enable_radio_hls`](#musicenable_radio_hls) but affects only playlis
 
 Array of allowed radio and podcast streaming hosts. These are not needed for HLS-type streams. Non-HLS stream sources need to be allowed if and only if the streams are *not* relayed via the cloud server. Default is `[]`, i.e. no sources are allowed. If you are not concerned about the security implications, it's possible to allow any source URL by defining the value `['http://*:*', 'https://*:*']`. The given URLs will be added to the Content-Security-Policy header [media-src](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/media-src).
 
+### music.allow_local_remote_servers
+Allow loading podcast feeds and audio streams from internal/private IP addresses. To prevent abuse by malicious actors, streams from such sources are never relayed through the Nextcloud server, even when [`music.relay_radio_stream`](#musicrelay_radio_stream) and [`music.relay_podcast_stream`](#musicrelay_podcast_stream) are enabled. Hence, streaming from an internal IP usually requires also configuring the [`music.allowed_stream_src`](#musicallowed_stream_src). The default value is the value of the setting `allow_local_remote_servers` (a Nextcloud-wide setting for similar purposes which defaults to `false`). *New in Music v3.3.0.*
+
 ### music.podcast_auto_update_interval
 
 The interval for automatic podcast update checks in hours. Decimal value can be used for sub-hour resolution. Negative value will disable automatic updating. The default value is `24` hours.
@@ -84,5 +87,3 @@ Possible values:
 - `true` (default): Use `ffmpeg` binary found from the path if present
 - `false`: Never user `ffmpeg` to transcode audio streams
 - <path_to_ffmpeg>: Use `ffmpeg` binary path from this path, e.g. `'/bin/custom_ffmpeg'`
-
-### music.allow_local_remote_servers
