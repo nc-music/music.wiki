@@ -1,4 +1,4 @@
-The following keys may be defined in the file `<cloud root>/config/config.php` for server-wide settings of the Music app. This description is valid for **Music v3.2.0** and later. On older versions, some of the keys are not present and some have different default values.
+The following keys may be defined in the file `<cloud root>/config/config.php` for server-wide settings of the Music app. This description is valid for **Music v3.3.0** and later. On older versions, some of the keys are not present and some have different default values.
 
 ### music.lastfm_api_key
 
@@ -76,3 +76,13 @@ Enable scanning of the Lyrics3 tags. Default `false`. *New in Music v3.2.0.*
 ### music.tag_enabled_ape
 
 Enable scanning of the APE tags. Default `true`. *New in Music v3.2.0.*
+
+### music.use_ffmpeg
+
+Use `ffmpeg` to transcode the audio streams in the Subsonic and Ampache APIs, when the client requests transcoding. *New in Music v3.3.0.*
+Possible values:
+- `true` (default): Use `ffmpeg` binary found from the path if present
+- `false`: Never user `ffmpeg` to transcode audio streams
+- <path_to_ffmpeg>: Use `ffmpeg` binary path from this path, e.g. `'/bin/custom_ffmpeg'`
+
+### music.allow_local_remote_servers
