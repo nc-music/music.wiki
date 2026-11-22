@@ -1,3 +1,5 @@
+**NOTE: Last.fm [will require a paid subscription to use their API starting from 2026-12-01](https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030). Music app's integration with the API should continue to work for those users with the subscription but the feature will no longer be tested nor developed further by the Music app's developer.**
+
 It is possible to set up the Music app to show details about artists, albums, and songs from the [Last.fm](https://www.last.fm/home) service. Also scrobbling the plays to Last.fm is supported starting from Music v2.5.0. Setting this up is a two-phase process:
 1. Obtain an API key from Last.fm
 2. Insert that API key (and secret) to your `config/config.php`
