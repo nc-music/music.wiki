@@ -19,7 +19,9 @@ From here, you need at least the long string of letters and numbers after the la
 
 ## 2. Inserting the API key to your config file
 
-After you have the Last.fm API key, you should add it to the config file of your cloud instance. If, for example, you have installed Nextcloud to `/var/www/html/nextcloud`, the settings file can be found from `/var/www/html/nextcloud/config/config.php`.
+After you have the Last.fm API key, you should add it to the config file of your cloud instance. This is possible via the Nextcloud administration settings web UI starting from Music v3.2.0. Alternatively, you may edit `config.php` manually like follows:
+
+If, for example, you have installed Nextcloud to `/var/www/html/nextcloud`, the settings file can be found from `/var/www/html/nextcloud/config/config.php`.
 
 Once you have the file open, you need to add a new key-value pair to the file, using the previously obtained API key. It should look something like
 ```
